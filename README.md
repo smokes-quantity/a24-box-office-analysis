@@ -4,9 +4,9 @@
 
 ## Team
 - Landon Kirk (Project Manager)
-- [Teammate 2]
-- [Teammate 3]
-- [Teammate 4]
+- Ben Boss
+- Sophia O Hara
+- Ethan Herteux
 
 ## Business Problem
 The target company for our final project is A24, an indie production company that distributes both movies and TV shows, founded in 2012. This company has built their whole brand on distinctive, low-budget filmmaking, and that's where the problem comes in. This model carries real financial risk. If A24 has a movie that flops at the box office, they take a much bigger hit than a major studio like Disney would. To solve this problem, A24 needs a data-driven framework that is built from public movie data to help them predict which projects will make a profit.
