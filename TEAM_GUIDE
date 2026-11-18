@@ -109,6 +109,24 @@ We are allowed to use AI, but not as a copy and paste machine. Prof will check t
 
 ---
 
+### How to use the steps below
+Every numbered step below is one step in your notebook. By default, each step is three cells:
+1. A **text cell** saying what you're about to do and why
+2. A **code cell** with a few lines
+3. A **text cell** saying what the output means
+
+Steps marked **(text only)** need no code. They're decisions or checks, so write your reasoning in a text cell.
+
+Also:
+- Start your notebook with a **text cell** containing the title, your name, and a short goal for your task.
+- End your notebook with a **text cell** summarizing what you did and what you found.
+
+You can use AI to write the code for each step, one step at a time. Give the AI the context so it doesn't guess. Example prompt:
+
+"I'm in Google Colab. I have a pandas table called df from the TMDB movies dataset. Its columns are: id, title, vote_average, vote_count, status, release_date, revenue, runtime, adult, backdrop_path, budget, homepage, imdb_id, original_language, original_title, overview, popularity, poster_path, tagline, genres, production_companies, production_countries, spoken_languages, keywords. Step: count how many rows have budget equal to 0. Keep the code to a few lines and explain each line."
+
+Run the code, check that the output makes sense, and write the text cells in your own words.
+
 ## PART 6: WHO DOES WHAT? (STEP BY STEP FOR EACH PERSON)
 
 ### Ben: General cleaning (file: `drafts/ben_cleaning.ipynb`)
