@@ -137,7 +137,7 @@ Goal: turn the messy TMDB data into a clean table we can model.
 4. Keep only rows where budget and revenue are both above 0.
 5. Keep only films with status "Released". Remove future release dates and missing dates.
 6. Remove fake entries by requiring a minimum number of votes (`vote_count`). Try a small number like 10, and look at what gets removed.
-7. Check for very small budgets (like $200) that look fake and decide a cutoff with the team.
+7. Check for very small budgets (like $200) that look fake and decide a cutoff with the team. (TEXT ONLY)
 8. Create a new column called `profitable`: 1 if revenue is greater than budget, 0 if not.
 9. Count how many films are profitable vs not.
 10. Keep only useful columns (title, release_date, budget, revenue, runtime, genres, production_companies, popularity, vote_average, vote_count, original_language, profitable).
@@ -163,7 +163,7 @@ Goal: find patterns and make the charts for the presentation.
 4. Scatter plot of budget vs revenue.
 5. Profitable vs not profitable by genre.
 6. When Ethan's studio column is ready, compare the studios: budget, revenue, and how often their films are profitable.
-7. Pick the 5 to 6 best charts. Give them consistent colors, clear titles, and labeled axes. These go straight into the slides.
+7. Pick the 5 to 6 best charts. Give them consistent colors, clear titles, and labeled axes. These go straight into the slides. (TEXT ONLY)
 
 ### Landon: Project Manager
 - Intro, business problem, and two credible references (one from an independent source like a news article)
