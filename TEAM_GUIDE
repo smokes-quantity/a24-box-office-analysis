@@ -46,11 +46,11 @@ Do this whenever you finish a chunk of work, and always before you stop for the 
 3. In the repository dropdown, pick `a24-box-office-analysis`. If you don't see it, look for a checkbox about including private repos and check it.
 4. In the file path box type `drafts/yourname_task.ipynb` (example: `drafts/ben_cleaning.ipynb`).
 5. Click **OK**.
-6. Check that it worked by opening the repo link, clicking the **drafts** folder, and looking for your file.
+6. Check that it worked by going to the repo's main page, clicking the **drafts** folder, and looking for your file.
 
 ### Method B: Backup if Method A doesn't work
 1. In Colab click **File**, then **Download**, then **Download .ipynb**. The file goes to your Downloads folder.
-2. Open the repo link, then click the **drafts** folder.
+2. Go to the repo's main page, then click the **drafts** folder.
 3. Click **Add file** (top right), then **Upload files**.
 4. Drag your downloaded file into the box, or click "choose your files."
 5. Scroll down and click the green **Commit changes** button.
@@ -109,6 +109,8 @@ We are allowed to use AI, but not as a copy and paste machine. Prof will check t
 
 ---
 
+## PART 6: WHO DOES WHAT? (STEP BY STEP FOR EACH PERSON)
+
 ### How to use the steps below
 Every numbered step below is one step in your notebook. By default, each step is three cells:
 1. A **text cell** saying what you're about to do and why
@@ -127,8 +129,6 @@ You can use AI to write the code for each step, one step at a time. Give the AI 
 
 Run the code, check that the output makes sense, and write the text cells in your own words.
 
-## PART 6: WHO DOES WHAT? (STEP BY STEP FOR EACH PERSON)
-
 ### Ben: General cleaning (file: `drafts/ben_cleaning.ipynb`)
 Goal: turn the messy TMDB data into a clean table we can model.
 1. Load the data (Part 2).
@@ -137,7 +137,7 @@ Goal: turn the messy TMDB data into a clean table we can model.
 4. Keep only rows where budget and revenue are both above 0.
 5. Keep only films with status "Released". Remove future release dates and missing dates.
 6. Remove fake entries by requiring a minimum number of votes (`vote_count`). Try a small number like 10, and look at what gets removed.
-7. Check for very small budgets (like $200) that look fake and decide a cutoff with the team. (TEXT ONLY)
+7. Check for very small budgets (like $200) that look fake and decide a cutoff with the team. (text only)
 8. Create a new column called `profitable`: 1 if revenue is greater than budget, 0 if not.
 9. Count how many films are profitable vs not.
 10. Keep only useful columns (title, release_date, budget, revenue, runtime, genres, production_companies, popularity, vote_average, vote_count, original_language, profitable).
@@ -163,7 +163,7 @@ Goal: find patterns and make the charts for the presentation.
 4. Scatter plot of budget vs revenue.
 5. Profitable vs not profitable by genre.
 6. When Ethan's studio column is ready, compare the studios: budget, revenue, and how often their films are profitable.
-7. Pick the 5 to 6 best charts. Give them consistent colors, clear titles, and labeled axes. These go straight into the slides. (TEXT ONLY)
+7. Pick the 5 to 6 best charts. Give them consistent colors, clear titles, and labeled axes. These go straight into the slides. (text only)
 
 ### Landon: Project Manager
 - Intro, business problem, and two credible references (one from an independent source like a news article)
