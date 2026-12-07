@@ -15,6 +15,7 @@ We predict whether a film makes more than its budget using only information know
 ## Files
 - final_notebook.ipynb has the full analysis and models
 - cleaned_movies.csv is the cleaned data the models use
+- - A24 Box Office Risk Final Project Slides - IS4487.pdf has the presentation slides
 
 ## Data
 [TMDB Movies Dataset on Kaggle](https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies)
